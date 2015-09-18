@@ -22,7 +22,7 @@ Enviau les vostres dubtes o problemes a [[img src=Otaemail.jpg alt=OTAEMail]]
 
 
 <table border=0 style="width:100%;text-align:center">
-<tr><td align="center" style="text-align:center">  <img src="./attachment/PuigSistra_Thumb.jpg" alt="Puig Sistra"><br>
+<tr><td align="center" style="text-align:center">  ![/PuigSistra](https://sourceforge.net/p/sistra/wiki/Home/attachment/PuigSistra_Thumb.jpg)<br>
 <a href="http://ca.wikipedia.org/wiki/Puig_Sistra" target="_blank">Puig Sistra</a> - Autor  <a href="http://marcbota.blogspot.com/2011/10/puig-sistra-i-puig-de-les-agudes.html"> Marc Bota </a>
 </td></tr></table>
 
